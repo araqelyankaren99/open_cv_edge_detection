@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - open_cv_edge_detection (0.0.1):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - open_cv_edge_detection (from `.symlinks/plugins/open_cv_edge_detection/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  open_cv_edge_detection:
+    :path: ".symlinks/plugins/open_cv_edge_detection/ios"
+
+SPEC CHECKSUMS:
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  open_cv_edge_detection: e52dbe43ff87a1bf174e2f25dff4ca528e661569
+
+PODFILE CHECKSUM: 4305caec6b40dde0ae97be1573c53de1882a07e5
+
+COCOAPODS: 1.16.2
